@@ -1,91 +1,75 @@
-Project Title: Titanic Dataset Analysis using Python
+# Titanic Survival Analysis | Exploratory Data Analysis
 
-Description:
-This project performs Exploratory Data Analysis (EDA) on the Titanic dataset using Python. The goal is to analyze passenger data and identify key factors that affected survival.
+## Project Overview
 
-Technologies Used:
+This project explores the Titanic passenger dataset using Python and Exploratory Data Analysis (EDA). It examines passenger information and visualizes patterns in survival across gender, passenger class, age, and ticket fare.
+
+The analysis is provided as an interactive Jupyter Notebook.
+
+## Notebook
+
+Open **[Titanic_Exploratory_Data_Analysis.ipynb](Titanic_Exploratory_Data_Analysis.ipynb)** to view the complete analysis, including:
+
+- Dataset inspection using Pandas
+- Missing-value checks and basic data cleaning
+- Duplicate-value inspection
+- Outlier exploration using the IQR method
+- Survival analysis by gender, age group, and passenger class
+- Visualizations using Matplotlib and Seaborn
+- A final data-storytelling summary
+
+## Dataset
+
+- **Dataset:** Titanic passenger dataset
+- **Rows:** 891
+- **Columns:** 12 (in the commonly used training dataset)
+- **Target column:** `Survived` (0 = did not survive, 1 = survived)
+
+The dataset is not included in this repository. Download the training CSV from the [Kaggle Titanic competition](https://www.kaggle.com/competitions/titanic/data) and place the file named **`Titanic-Dataset.csv`** in the same folder as the notebook.
+
+## Technologies Used
+
 - Python
+- Jupyter Notebook
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
 
-Project Structure:
-- data/ : Dataset files
-- notebooks/ : Jupyter notebooks
-- visuals/ : Generated plots
-- README.md : Project documentation
+## Run the Notebook
 
-Steps Performed:
-1. Data loading and inspection
-2. Data cleaning
-3. Exploratory Data Analysis
-4. Visualization
-5. Insight generation
+1. Clone or download this repository.
+2. Download `Titanic-Dataset.csv` from Kaggle and place it beside the notebook.
+3. Install the required libraries:
 
-Conclusion:
-The analysis shows that gender, passenger class, and age were key factors influencing survival.
+   ```bash
+   pip install pandas numpy matplotlib seaborn jupyter
+   ```
 
-# 🚢 Titanic Data Analysis using Python
+4. Start Jupyter Notebook:
 
-## 📌 Project Overview
-The Titanic Data Analysis project focuses on exploring and analyzing passenger data from the Titanic disaster to identify key factors that influenced survival.  
-This project uses **Exploratory Data Analysis (EDA)** techniques to uncover patterns and insights using Python.
----
-## 📊 Dataset Information
-- **Source:** Kaggle Titanic Dataset
-- **Rows:** 891 passengers
-- **Columns:** 12 features
-### Key Features
-- `Survived` – Survival status (0 = No, 1 = Yes)
-- `Pclass` – Passenger class (1st, 2nd, 3rd)
-- `Sex` – Gender
-- `Age` – Passenger age
-- `SibSp` – Siblings/Spouses onboard
-- `Parch` – Parents/Children onboard
-- `Fare` – Ticket fare
-- `Embarked` – Port of embarkation
----
-## 🎯 Project Objectives
-- Understand the structure of the Titanic dataset  
-- Handle missing and inconsistent data  
-- Perform Exploratory Data Analysis (EDA)  
-- Visualize survival patterns  
----
+   ```bash
+   jupyter notebook
+   ```
 
-## 🛠 Technologies & Libraries Used
-- Python  
-- Pandas  
-- Matplotlib  
-- Seaborn  
----
-## 🔍 Steps Performed
-1. Data loading and inspection  
-2. Data cleaning and preprocessing  
-3. Handling missing values  
-4. Exploratory Data Analysis (EDA)  
-5. Data visualization  
-6. Insight generation  
----
-## 📈 Exploratory Data Analysis
-The following analyses were performed:
-- Survival count distribution  
-- Survival by gender  
-- Survival by passenger class  
-- Age distribution analysis  
-- Fare vs survival comparison  
----
-## 🧠 Key Insights
-- Females had a higher survival rate than males  
-- Passengers in **1st class** survived more than others  
-- Children had better chances of survival  
-- Higher ticket fare increased survival probability  
----
-## 📊 Visualizations Used
-- Count plots  
-- Bar charts  
-- Box plots  
----
-## ✅ Conclusion
-Exploratory Data Analysis revealed that **gender, passenger class, and age** were the most important factors influencing survival.  
-The Titanic dataset is excellent for beginners to practice data analysis and visualization skills.
+5. Open `Titanic_Exploratory_Data_Analysis.ipynb` and run the cells in order.
+
+## Key Areas Explored
+
+- Overall survival distribution
+- Survival rates by gender
+- Survival rates across passenger classes
+- Age-group survival patterns
+- Ticket fare and survival patterns
+
+## Repository Structure
+
+```text
+Titanic_exploration_data_analysis/
+├── Titanic_Exploratory_Data_Analysis.ipynb
+└── README.md
+```
+
+## Note
+
+This repository presents an exploratory analysis, not a trained prediction model. The observations describe patterns in the dataset and should not be interpreted as proof of causation.
