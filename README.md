@@ -34,7 +34,7 @@ The repository includes `Titanic-Dataset.csv`, the Kaggle Titanic training datas
 ## Run the Notebook
 
 1. Clone or download this repository.
-2. Download `Titanic-Dataset.csv` from Kaggle and place it beside the notebook.
+2. The `Titanic-Dataset.csv` file is already included in the repository root; keep it in the same folder as the notebook.
 3. Install the required libraries:
 
    ```bash
@@ -61,8 +61,9 @@ The repository includes `Titanic-Dataset.csv`, the Kaggle Titanic training datas
 
 ```text
 Titanic_exploration_data_analysis/
-├── Titanic_Exploratory_Data_Analysis.ipynb
-└── README.md
+├── README.md
+├── Titanic-Dataset.csv
+└── Titanic_Exploratory_Data_Analysis.ipynb
 ```
 
 ## Note
