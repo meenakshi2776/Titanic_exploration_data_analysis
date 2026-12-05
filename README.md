@@ -20,12 +20,7 @@ Open **[Titanic_Exploratory_Data_Analysis.ipynb](Titanic_Exploratory_Data_Analys
 
 ## Dataset
 
-- **Dataset:** Titanic passenger dataset
-- **Rows:** 891
-- **Columns:** 12 (in the commonly used training dataset)
-- **Target column:** `Survived` (0 = did not survive, 1 = survived)
-
-The dataset is not included in this repository. Download the training CSV from the [Kaggle Titanic competition](https://www.kaggle.com/competitions/titanic/data) and place the file named **`Titanic-Dataset.csv`** in the same folder as the notebook.
+The repository includes `Titanic-Dataset.csv`, the Kaggle Titanic training dataset (891 passenger records and 12 columns). It contains passenger details and the `Survived` target column. The CSV is stored in the repository root, so the notebook can load it directly using `pd.read_csv("Titanic-Dataset.csv")`.
 
 ## Technologies Used
 
